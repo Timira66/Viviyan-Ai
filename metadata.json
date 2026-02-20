@@ -1,0 +1,5 @@
+{
+  "name": "Universal AI Chat",
+  "description": "A Gemini-style chat interface with OpenRouter integration, image generation, and voice support.",
+  "requestFramePermissions": ["microphone"]
+}
